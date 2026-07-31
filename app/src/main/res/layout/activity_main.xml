@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <!-- 入力画面 -->
+    <LinearLayout
+        android:id="@+id/layoutInput"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="32dp"
+        android:background="#000000">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="テキストを入力"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:layout_marginBottom="24dp" />
+
+        <EditText
+            android:id="@+id/editInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ここに入力..."
+            android:textColorHint="#888888"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:background="@drawable/edit_text_bg"
+            android:padding="16dp"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:maxLines="6"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnConfirm"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="表示する"
+            android:textSize="18sp"
+            android:backgroundTint="#1E88E5"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnVoice"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="🎤 音声入力"
+            android:textSize="18sp"
+            android:backgroundTint="#43A047" />
+
+    </LinearLayout>
+
+    <!-- 表示画面 -->
+    <FrameLayout
+        android:id="@+id/layoutDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#000000"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tvBigText"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:textColor="#FFFFFF"
+            android:textSize="72sp"
+            android:fontFamily="sans-serif-bold"
+            android:padding="16dp"
+            android:autoSizeTextType="uniform"
+            android:autoSizeMinTextSize="24sp"
+            android:autoSizeMaxTextSize="200sp"
+            android:autoSizeStepGranularity="2sp"
+            app:autoSizeTextType="uniform"
+            app:autoSizeMinTextSize="24sp"
+            app:autoSizeMaxTextSize="200sp"
+            app:autoSizeStepGranularity="2sp" />
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← 戻る"
+            android:textSize="14sp"
+            android:backgroundTint="#333333"
+            android:alpha="0.7"
+            android:layout_gravity="bottom|end"
+            android:layout_margin="16dp" />
+
+    </FrameLayout>
+
+</FrameLayout>
