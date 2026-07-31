@@ -5,7 +5,7 @@ pluginManagement {
         gradlePluginPortal()
     }
 }
-dependsOn {
+dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
